@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+
+{% block title %}Menú Principal{% endblock %}
+
+{% block content %}
+<section class="tarjeta">
+    <h2>Menú Principal</h2>
+    <p>Seleccionar el ejercicio a revisar:</p>
+
+        <div class="botones-menu">
+            <a href="{{ url_for('ejercicio1') }}" class="btn btn-ej1 btn-cuadrado">
+                Ejercicio 1
+            </a>
+
+            <a href="{{ url_for('ejercicio2') }}" class="btn btn-ej2 btn-cuadrado">
+                Ejercicio 2
+            </a>
+        </div>
+
+</section>
+{% endblock %}

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}Examen Programación Web{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header class="header">
+        <h1>Examen Programación Web - Flask</h1>
+        <p class="subtitulo">Aplicación con Formularios y Procesamiento en Python</p>
+    </header>
+
+    <main class="contenedor">
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer class="footer">
+        <p>Desarrollado por {{ "Armando Ortiz Espinoza" }}</p>
+    </footer>
+</body>
+</html>

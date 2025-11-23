@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+
+{% block title %}Ejercicio 2{% endblock %}
+
+{% block content %}
+<section class="tarjeta">
+    <h2>Inicio de sesión</h2>
+
+    {% if error %}
+        <div class="alerta alerta-error">{{ error }}</div>
+    {% endif %}
+
+    {% if mensaje %}
+        <div class="alerta alerta-ok">{{ mensaje }}</div>
+    {% endif %}
+
+    <form action="{{ url_for('ejercicio2') }}" method="post" class="formulario">
+        <div class="campo">
+            <label for="usuario">Usuario:</label>
+            <input type="text" id="usuario" name="usuario" required>
+        </div>
+
+        <div class="campo">
+            <label for="password">Contraseña:</label>
+            <input type="password" id="password" name="password" required>
+        </div>
+
+        <div class="acciones-form">
+            <button type="submit" class="btn btn-ej2">Ingresar</button>
+            <a href="{{ url_for('index') }}" class="btn btn-secundario">Volver al menú</a>
+        </div>
+    </form>
+</section>
+{% endblock %}
